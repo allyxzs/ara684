@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="28" fill="#241d18"/>
+  <rect x="22" y="52" width="196" height="136" rx="16" fill="#3a2f28" stroke="#171210" stroke-width="4"/>
+  <rect x="38" y="68" width="164" height="76" rx="8" fill="#f2e4c4"/>
+  <rect x="38" y="68" width="164" height="24" rx="8" fill="#b3402e"/>
+  <text x="120" y="85" font-family="Georgia, serif" font-size="14" fill="#fff3e0" text-anchor="middle">ARA 684</text>
+  <rect x="58" y="100" width="124" height="36" rx="18" fill="#241d18"/>
+  <g fill="#f2e4c4">
+    <rect x="74" y="102" width="7" height="32" rx="3"/>
+    <rect x="74" y="102" width="7" height="32" rx="3" transform="rotate(60 77 118)"/>
+    <rect x="74" y="102" width="7" height="32" rx="3" transform="rotate(120 77 118)"/>
+    <rect x="159" y="102" width="7" height="32" rx="3"/>
+    <rect x="159" y="102" width="7" height="32" rx="3" transform="rotate(60 162 118)"/>
+    <rect x="159" y="102" width="7" height="32" rx="3" transform="rotate(120 162 118)"/>
+  </g>
+  <circle cx="77" cy="118" r="7" fill="#b3402e"/>
+  <circle cx="162" cy="118" r="7" fill="#b3402e"/>
+  <path d="M66 188 L174 188 L158 150 L82 150 Z" fill="#2e251f" stroke="#171210" stroke-width="3"/>
+  <circle cx="52" cy="206" r="11" fill="#b3402e"/>
+  <path d="M92 196 L92 216 L110 206 Z" fill="#2e6b34"/>
+  <rect x="136" y="196" width="20" height="20" fill="#5d4a33"/>
+</svg>

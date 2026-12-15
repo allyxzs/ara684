@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="545" viewBox="0 0 820 545" role="img" aria-label="Fita cassete do fluxo Fechar o relatório da manhã">
+<rect width="820" height="545" fill="#241d18"/>
+<rect x="40" y="34" width="740" height="300" rx="26" fill="#3a2f28" stroke="#171210" stroke-width="4"/>
+<rect x="76" y="62" width="668" height="196" rx="12" fill="#f2e4c4"/>
+<rect x="76" y="62" width="668" height="40" rx="12" fill="#b3402e"/>
+<text x="410" y="89" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#fff3e0">ARA 684 · Fechar o relatório da manhã</text>
+<rect x="196" y="122" width="428" height="104" rx="52" fill="#241d18"/>
+<circle cx="268" cy="174" r="40" fill="#171210"/>
+<rect x="263" y="140" width="11" height="68" rx="5" fill="#f2e4c4" transform="rotate(0 268 174)"/>
+<rect x="263" y="140" width="11" height="68" rx="5" fill="#f2e4c4" transform="rotate(60 268 174)"/>
+<rect x="263" y="140" width="11" height="68" rx="5" fill="#f2e4c4" transform="rotate(120 268 174)"/>
+<rect x="263" y="140" width="11" height="68" rx="5" fill="#f2e4c4" transform="rotate(180 268 174)"/>
+<rect x="263" y="140" width="11" height="68" rx="5" fill="#f2e4c4" transform="rotate(240 268 174)"/>
+<rect x="263" y="140" width="11" height="68" rx="5" fill="#f2e4c4" transform="rotate(300 268 174)"/>
+<circle cx="268" cy="174" r="13" fill="#b3402e"/>
+<circle cx="552" cy="174" r="40" fill="#171210"/>
+<rect x="547" y="140" width="11" height="68" rx="5" fill="#f2e4c4" transform="rotate(0 552 174)"/>
+<rect x="547" y="140" width="11" height="68" rx="5" fill="#f2e4c4" transform="rotate(60 552 174)"/>
+<rect x="547" y="140" width="11" height="68" rx="5" fill="#f2e4c4" transform="rotate(120 552 174)"/>
+<rect x="547" y="140" width="11" height="68" rx="5" fill="#f2e4c4" transform="rotate(180 552 174)"/>
+<rect x="547" y="140" width="11" height="68" rx="5" fill="#f2e4c4" transform="rotate(240 552 174)"/>
+<rect x="547" y="140" width="11" height="68" rx="5" fill="#f2e4c4" transform="rotate(300 552 174)"/>
+<circle cx="552" cy="174" r="13" fill="#b3402e"/>
+<rect x="308" y="166" width="204" height="16" fill="#0f0c0a"/>
+<text x="410" y="250" text-anchor="middle" font-family="monospace" font-size="14" fill="#5d4a33">9 passos · 9 ok · 0 falhas · 0 pulados · 4330ms simulados</text>
+<path d="M190 334 L630 334 L588 262 L232 262 Z" fill="#2e251f" stroke="#171210" stroke-width="3"/>
+<circle cx="66" cy="60" r="8" fill="#171210"/><line x1="61" y1="60" x2="71" y2="60" stroke="#8a7a63" stroke-width="3"/>
+<circle cx="754" cy="60" r="8" fill="#171210"/><line x1="749" y1="60" x2="759" y2="60" stroke="#8a7a63" stroke-width="3"/>
+<circle cx="66" cy="308" r="8" fill="#171210"/><line x1="61" y1="308" x2="71" y2="308" stroke="#8a7a63" stroke-width="3"/>
+<circle cx="754" cy="308" r="8" fill="#171210"/><line x1="749" y1="308" x2="759" y2="308" stroke="#8a7a63" stroke-width="3"/>
+<text x="52" y="368" font-family="monospace" font-size="12" fill="#e8dcc0">1. abrir-sistema · abrir</text>
+<rect x="400" y="358" width="279" height="11" rx="5" fill="#c96f4a"/>
+<text x="687" y="368" font-family="monospace" font-size="12" fill="#e8dcc0">800ms</text>
+<text x="52" y="383" font-family="monospace" font-size="12" fill="#e8dcc0">2. digitar-usuario · digitar</text>
+<rect x="400" y="373" width="300" height="11" rx="5" fill="#c96f4a"/>
+<text x="708" y="383" font-family="monospace" font-size="12" fill="#e8dcc0">860ms</text>
+<text x="52" y="398" font-family="monospace" font-size="12" fill="#e8dcc0">3. digitar-senha · digitar</text>
+<rect x="400" y="388" width="286" height="11" rx="5" fill="#c96f4a"/>
+<text x="694" y="398" font-family="monospace" font-size="12" fill="#e8dcc0">820ms</text>
+<text x="52" y="413" font-family="monospace" font-size="12" fill="#e8dcc0">4. clicar-entrar · clicar</text>
+<rect x="400" y="403" width="87" height="11" rx="5" fill="#c96f4a"/>
+<text x="495" y="413" font-family="monospace" font-size="12" fill="#e8dcc0">250ms</text>
+<text x="52" y="428" font-family="monospace" font-size="12" fill="#e8dcc0">5. esperar-carregar · esperar</text>
+<rect x="400" y="418" width="209" height="11" rx="5" fill="#c96f4a"/>
+<text x="617" y="428" font-family="monospace" font-size="12" fill="#e8dcc0">600ms</text>
+<text x="52" y="443" font-family="monospace" font-size="12" fill="#e8dcc0">6. selecionar-mes · selecionar</text>
+<rect x="400" y="433" width="122" height="11" rx="5" fill="#c96f4a"/>
+<text x="530" y="443" font-family="monospace" font-size="12" fill="#e8dcc0">350ms</text>
+<text x="52" y="458" font-family="monospace" font-size="12" fill="#e8dcc0">7. conferir-total · conferir</text>
+<rect x="400" y="448" width="62" height="11" rx="5" fill="#c96f4a"/>
+<text x="470" y="458" font-family="monospace" font-size="12" fill="#e8dcc0">180ms</text>
+<text x="52" y="473" font-family="monospace" font-size="12" fill="#e8dcc0">8. extrair-protocolo · extrair</text>
+<rect x="400" y="463" width="76" height="11" rx="5" fill="#c96f4a"/>
+<text x="484" y="473" font-family="monospace" font-size="12" fill="#e8dcc0">220ms</text>
+<text x="52" y="488" font-family="monospace" font-size="12" fill="#e8dcc0">9. exportar-pdf · clicar</text>
+<rect x="400" y="478" width="87" height="11" rx="5" fill="#c96f4a"/>
+<text x="495" y="488" font-family="monospace" font-size="12" fill="#e8dcc0">250ms</text>
+<text x="52" y="532" font-family="monospace" font-size="12" fill="#a08b6d">repetição simulada — nenhum aplicativo foi controlado · segredos mascarados (••••)</text>
+</svg>
