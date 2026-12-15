@@ -1,0 +1,21 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22"
+      - name: Testes, demo e gráfico
+        run: |
+          chmod +x bin/ara684
+          go vet ./...
+          go test ./... -count=1
+          ./bin/ara684 demo
+          ./bin/ara684 validar exemplo/fluxo-exemplo.json
+          ./bin/ara684 repetir exemplo/fluxo-exemplo.json
+          ./bin/ara684 editar exemplo/fluxo-exemplo.json --duplicar clicar-entrar
+          ./bin/ara684 grafico /tmp/ara684-grafico.svg
+          diff assets/grafico.svg /tmp/ara684-grafico.svg
